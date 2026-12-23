@@ -1,0 +1,8 @@
+data/
+checkpoints/
+wandb/
+__pycache__/
+*.bin
+*.pt
+.DS_Store
+.ipynb_checkpoints/
